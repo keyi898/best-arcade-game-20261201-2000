@@ -1,0 +1,30 @@
+'use strict';
+/* Neon Aegis — shared tuning constants. One job: numbers every other file reads. */
+var CONFIG = {
+  WIDTH: 1280,
+  HEIGHT: 720,
+  STATION_R: 56,
+  STATION_MAX_HP: 100,
+  PLAYER_R: 14,
+  PLAYER_SPEED: 340,
+  PLAYER_START_LIVES: 3,
+  BULLET_SPEED: 720,
+  BULLET_R: 4,
+  FIRE_COOLDOWN: 0.14,
+  DRONE_SPEED_MIN: 55,
+  DRONE_SPEED_MAX: 110,
+  DRONE_R: 13,
+  HUNTER_R: 16,
+  CARRIER_R: 26,
+  SCORE_DRONE: 100,
+  SCORE_HUNTER: 250,
+  SCORE_CARRIER: 500,
+  SCORE_PICKUP: 50,
+  PICKUP_R: 12,
+  PICKUP_LIFE: 9,
+  WAVE_BASE_COUNT: 6,
+  WAVE_GROWTH: 3,
+  SPAWN_INTERVAL: 0.85,
+  SHAKE_DECAY: 6,
+  STAR_COUNT: 140
+};
